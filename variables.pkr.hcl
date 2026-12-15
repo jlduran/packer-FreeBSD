@@ -5,7 +5,7 @@ variable "arch" {
 
 variable "branch" {
   type    = string
-  default = "RC2"
+  default = "RELEASE"
 }
 
 variable "build_date" {
